@@ -1,7 +1,6 @@
 import { useState, useRef } from "react";
 import * as XLSX from "xlsx";
 import emailjs from "@emailjs/browser";
-import constants from "./components/const/Const";
 
 const YOUR_NAME = "Dinesh Jadhav";
 const YOUR_EMAIL = "jadhav.dinesh.dsj@gmail.com";
