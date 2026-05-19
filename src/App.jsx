@@ -3,24 +3,38 @@ import * as XLSX from "xlsx";
 import emailjs from "@emailjs/browser";
 import constants from "./components/const/Const";
 
+const YOUR_NAME = "Dinesh Jadhav";
+const YOUR_EMAIL = "jadhav.dinesh.dsj@gmail.com";
+const YOUR_PHONE = "+91 7774957853";
+const YOUR_ROLE = "React Developer";
+const YOUR_SKILLS =
+  "HTML, CSS, JavaScript, ReactJS, BootStrap, Tailwind CSS, Git, MySQL";
+const YOUR_EXPERIENCE = "3 years";
+const YOUR_RESUME_LINK =
+  "https://docs.google.com/document/d/1w2CC2PQyRMOTfyRtI-iFz12qR2c__h2r/edit?usp=sharing&ouid=109033097116910972088&rtpof=true&sd=true"; // Google Drive public link
+
+// ─── EMAILJS CREDENTIALS ──────────────────────────────────────────────────────
+const SERVICE_ID = "service_l4ddh3j";
+const TEMPLATE_ID = "template_1k1ojmk";
+const PUBLIC_KEY = "NVqRTBEkGVk8f72gc";
 // ─────────────────────────────────────────────────────────────────────────────
 
 const EMAIL_SUBJECT = `Application for ${YOUR_ROLE} Position – ${YOUR_NAME}`;
 const EMAIL_BODY = `Hi,
 
-I hope you're doing well! I'm reaching out to express my interest in ${constants.YOUR_ROLE} opportunities at your organization.
+I hope you're doing well! I'm reaching out to express my interest in ${YOUR_ROLE} opportunities at your organization.
 
-I have ${constants.YOUR_EXPERIENCE} of experience in ${constants.YOUR_SKILLS}. I'm confident I can bring real value to your team and would love the opportunity to contribute.
+I have ${YOUR_EXPERIENCE} of experience in ${YOUR_SKILLS}. I'm confident I can bring real value to your team and would love the opportunity to contribute.
 
-📎 Resume: ${constants.YOUR_RESUME_LINK}d
+📎 Resume: ${YOUR_RESUME_LINK}d
 
-I'd love to connect and discuss how my background aligns with your requirements. Please feel free to reach me at ${constants.YOUR_EMAIL} or ${constants.YOUR_PHONE}.
+I'd love to connect and discuss how my background aligns with your requirements. Please feel free to reach me at ${YOUR_EMAIL} or ${YOUR_PHONE}.
 
 Thank you for your time!
 
 Best regards,
-${constants.YOUR_NAME}
-${constants.YOUR_EMAIL} | ${constants.YOUR_PHONE}`;
+${YOUR_NAME}
+${YOUR_EMAIL} | ${YOUR_PHONE}`;
 
 export default function App() {
   const [emails, setEmails] = useState([]);
