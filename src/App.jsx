@@ -868,7 +868,7 @@ export default function App() {
             marginTop: 16,
           }}
         >
-          Free plan: 200 emails/month via EmailJS
+         @ 2026 Dinesh Jadhav. All rights reserved.
         </p>
       </div>
 
